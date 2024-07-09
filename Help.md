@@ -5,7 +5,9 @@
 <a href="https://ibb.co.com/tJ5Zb3Y"><img src="https://i.ibb.co.com/LZfQCv9/Screenshot-235.png" alt="Screenshot-235" border="0"></a> <br>
 3)Select pos 2 by right clicking a block <br>
 <a href="https://ibb.co.com/j8sNKsC"><img src="https://i.ibb.co.com/7SLfcL3/Screenshot-236.png" alt="Screenshot-236" border="0"></a> <br>
-This is the Area size(This is just the example not happening in game) <br>
+This is the Area size(This is just the example not happening in game) 
+Theres should be a image but its gone
+<br>
 4)Use /biometitlesetarea to set the Area name,Message,and which display to display the message <br>
 usage: /biometitlesetarea <area name> <message> <title or actionbar> <br>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co.com/PcdStTT/Screenshot-238.png" alt="Screenshot-238" border="0"></a> <br>
