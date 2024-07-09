@@ -1,9 +1,9 @@
 ## How to use Area wand
 1)use /biometitlewand to get Area wand <br>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co.com/kmdCGkq/Screenshot-234.png" alt="Screenshot-234" border="0"></a> <br>
-2)Select pos 1 by right clicking a block <br>
+2)Select pos 1 by left clicking a block <br>
 <a href="https://ibb.co.com/tJ5Zb3Y"><img src="https://i.ibb.co.com/LZfQCv9/Screenshot-235.png" alt="Screenshot-235" border="0"></a> <br>
-3)Select pos 2 by left clicking a block <br>
+3)Select pos 2 by right clicking a block <br>
 <a href="https://ibb.co.com/j8sNKsC"><img src="https://i.ibb.co.com/7SLfcL3/Screenshot-236.png" alt="Screenshot-236" border="0"></a> <br>
 This is the Area size(This is just the example not happening in game) <br>
 4)Use /biometitlesetarea to set the Area name,Message,and which display to display the message <br>
