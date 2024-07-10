@@ -9,7 +9,7 @@ This is the Area size(This is just the example not happening in game)
 Theres should be a image but its gone
 <br>
 4)Use /biometitlesetarea to set the Area name,Message,and which display to display the message <br>
-usage: /biometitlesetarea <area name> <message> <title or actionbar> <br>
+usage: `/biometitlesetarea <AreaName> <Message> <DisplayType>` <br> 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co.com/PcdStTT/Screenshot-238.png" alt="Screenshot-238" border="0"></a> <br>
 5)Check if the Area saved to Area.yml <br>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co.com/w4FZ3N0/Screenshot-239.png" alt="Screenshot-239" border="0"></a> <br>
